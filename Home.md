@@ -45,3 +45,6 @@ FDDB | http://vis-www.cs.umass.edu/fddb/ | 2850 изображений и 5171 �
 
 [https://micropython.org/](https://micropython.org/)
 
+## Ссылки
+
+- [“How to Approach OTA Updates for IoT” by Temboo](https://link.medium.com/dvOERRmuc7)
